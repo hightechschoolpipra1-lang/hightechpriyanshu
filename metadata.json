@@ -1,0 +1,6 @@
+{
+  "name": "High Tech School ERP",
+  "description": "Complete professional School Management ERP system for High Tech International School.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
